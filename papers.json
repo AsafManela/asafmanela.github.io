@@ -140,6 +140,59 @@
 			]
 		},
 		{
+			"title": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
+			"url": "elmmvwh/lookahead",
+			"coauthors": [
+				{
+					"name": "Joseph Engelberg",
+					"website": "http://rady.ucsd.edu/faculty/directory/engelberg/pub/portfolios/index.htm"
+				},
+				{
+					"name": "Songrun He",
+					"website": "https://www.songrunhe.com/"
+				},
+				{
+					"name": "Linying Lv",
+					"website": "https://www.linyinglv.com/"
+				},
+				{
+					"name": "William Mullins",
+					"website": "https://willmullins.net/"
+				},
+				{
+					"name": "Luka Vulicevic",
+					"website": "https://www.lukavulicevic.com/"
+				},
+				{
+					"name": "Jimmy Wu",
+					"website": "https://sites.wustl.edu/jimmywu/"
+				}
+			],
+			"publication": "Financial Analysts Journal, forthcoming",
+			"links": [
+				{
+					"text": "Citation",
+					"type": "cite"
+				},
+				{
+					"text": "Working Paper",
+					"type": "wp"
+				}
+			],
+			"awards": [],
+			"abstract": "We survey two complementary strategies for mitigating lookahead bias in large language models. The first, changing the text, anonymizes inputs so the model cannot link them to its training data; we focus on entity neutering, which uses the language model itself to iteratively remove identifying information. The second, changing the model, trains models exclusively on data available before each historical period; we focus on chronologically consistent language models for pretraining and instruction tuning. We illustrate both approaches when predicting stock returns from news and offer guidance on tool selection across research contexts.",
+			"presentations": "",
+			"media": [],
+			"section": "pubs",
+			"tags": [
+				"ai",
+				"text-analysis",
+				"machine-lrn",
+				"asset-pricing"
+			],
+			"lab": true
+		},
+		{
 			"title": "Chronologically Consistent Large Language Models",
 			"url": "hlmw/chronollm",
 			"coauthors": [
@@ -156,7 +209,7 @@
 					"website": "https://sites.wustl.edu/jimmywu/"
 				}
 			],
-			"publication": "Journal of Financial Economics, forthcoming",
+			"publication": "Journal of Financial Economics, 2026, Volume 185, pp. 104374",
 			"links": [
 				{
 					"text": "Citation",
@@ -174,6 +227,10 @@
 					"text": "Video",
 					"type": "goto",
 					"page": "https://www.youtube.com/watch?v=RWkVTPyTlSA"
+				},
+				{
+					"text": "Working Paper",
+					"type": "wp"
 				}
 			],
 			"awards": [],
