@@ -158,7 +158,7 @@ textit{
 
 
 \lang american
-Asaf Manela · Curriculum Vitae · October 2026
+Asaf Manela · Curriculum Vitae · December 2026
 \begin_inset ERT
 status open
 
@@ -344,13 +344,22 @@ Editorial Positions
 
 \begin_layout Labeling
 \labelwidthstring 00.00.0000
+2026– Associate Editor,
+ 
+\emph on
+Journal of Financial Economics
+\end_layout
+
+\begin_layout Labeling
+\labelwidthstring 00.00.0000
 2020– Associate Editor,
  
 \emph on
 Journal of Finance
 \end_layout
 
-\begin_layout Standard
+\begin_layout Labeling
+\labelwidthstring 00.00.0000
 
 \color blue
 \begin_inset CommandInset line
@@ -579,6 +588,43 @@ Publications
 
 \series bold
 \emph on
+Lookahead Bias in Large Language Models:
+ Measurement and Mitigation
+\series default
+\emph default
+ (with Joseph Engelberg,
+ Songrun He,
+ Linying Lv,
+ William Mullins,
+ Luka Vulicevic,
+ and Jimmy Wu)
+\end_layout
+
+\begin_layout Standard
+\noindent
+\align block
+
+\emph on
+Financial Analysts Journal,
+ forthcoming
+\end_layout
+
+\begin_layout Standard
+\noindent
+\align block
+We survey two complementary strategies for mitigating lookahead bias in large language models. The first, changing the text, anonymizes inputs so the model cannot link them to its training data; we focus on entity neutering, which uses the language model itself to iteratively remove identifying information. The second, changing the model, trains models exclusively on data available before each historical period; we focus on chronologically consistent language models for pretraining and instruction tuning. We illustrate both approaches when predicting stock returns from news and offer guidance on tool selection across research contexts.
+\begin_inset Newline newline
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\noindent
+\align block
+
+\series bold
+\emph on
 Chronologically Consistent Large Language Models
 \series default
 \emph default
@@ -592,7 +638,7 @@ Chronologically Consistent Large Language Models
 
 \emph on
 Journal of Financial Economics,
- forthcoming
+ 2026, Volume 185, pp. 104374
 \end_layout
 
 \begin_layout Standard
@@ -1243,8 +1289,8 @@ The Value of Information:
 \noindent
 \align block
 We show that under mild assumptions,
- the total value of information to informed traders in the market can be measured by the covariance between price changes and order flow.
- This covariance captures noise trader losses,
+ the total value of information to informed traders in the market can be measured by the covariation between price changes and order flow.
+ This covariation captures noise trader losses,
  which equal informed trader gains when market making is competitive.
  We estimate the value of information using high frequency data on US equities at about $3.5 million per year for the average stock.
  The aggregate value of information is about 0.04% of market cap,
@@ -1352,12 +1398,13 @@ We measure popular sentiment toward finance using a computational linguistics ap
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+\noindent
+\align block
+
 \color blue
-
-\begin_inset Newpage newpage
-\end_inset
-
-
 \begin_inset CommandInset line
 LatexCommand rule
 offset "0.5ex"
@@ -1377,6 +1424,11 @@ Conference Presentations
 \end_inset
 
 
+\end_layout
+
+\begin_layout Labeling
+\labelwidthstring MMMMM
+2027 Utah Winter Finance Conference**
 \end_layout
 
 \begin_layout Labeling
@@ -1547,9 +1599,9 @@ Seminar Presentations
  Tel-Aviv University,
  Hebrew University,
  University of Southern California,
- Emory University**,
- University of Washington**,
- Baruch College**
+ Emory University,
+ University of Washington,
+ Baruch College
 \end_layout
 
 \begin_layout Labeling
@@ -1698,6 +1750,13 @@ Seminar Presentations
 \end_layout
 
 \begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
 
 \color blue
 \begin_inset CommandInset line
@@ -1750,13 +1809,6 @@ Session Chair
 \begin_layout Labeling
 \labelwidthstring MMMMM
 2018 IDC annual conference in financial economics
-\end_layout
-
-\begin_layout Standard
-\begin_inset Newpage newpage
-\end_inset
-
-
 \end_layout
 
 \begin_layout Standard
@@ -2348,13 +2400,13 @@ PhD Supervision
 \begin_layout Standard
 Songrun He,
  dissertation committee chair,
- 2026 (TBD)
+ 2026 (Chinese University of Hong Kong)
 \begin_inset Newline newline
 \end_inset
 
 Jimmy Wu,
  dissertation committee chair,
- 2026 (TBD)
+ 2026 (University of Iowa)
 \begin_inset Newline newline
 \end_inset
 
@@ -2523,8 +2575,6 @@ height "2pt"
  
 \series default
 Affiliations
-\color inherit
-
 \end_layout
 
 \begin_layout Standard
@@ -2558,8 +2608,6 @@ height "2pt"
  
 \series default
 Hobbies
-\color inherit
-
 \end_layout
 
 \begin_layout Standard
@@ -2592,8 +2640,6 @@ height "2pt"
  
 \series default
 Languages
-\color inherit
-
 \end_layout
 
 \begin_layout Standard
